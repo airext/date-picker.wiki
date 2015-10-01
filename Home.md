@@ -1,5 +1,5 @@
 # Welcome to the date-picker wiki!
-# Usage
+###  Usage
 
 ````
 // get singleton instance

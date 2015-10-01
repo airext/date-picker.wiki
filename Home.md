@@ -1,7 +1,5 @@
-Welcome to the date-picker wiki!
-
-
-Usage
+# Welcome to the date-picker wiki!
+# Usage
 
 ````
 // get singleton instance
@@ -22,8 +20,6 @@ datePicker.date = new Date();
 
 //open
 datePicker.open();
-
-
 
 // handlers
 

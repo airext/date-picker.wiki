@@ -3,7 +3,7 @@ Welcome to the date-picker wiki!
 
 Usage
 
-`
+````
 // get singleton instance
 var datePicker : DatePicker = DatePicker.sharedInstance();
 
@@ -35,4 +35,4 @@ private function datePickerCancelListener(event : DatePickerEvent) : void {
 	trace('dispose me')
 }
 
-`
+````

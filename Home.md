@@ -32,3 +32,12 @@ private function datePickerCancelListener(event : DatePickerEvent) : void {
 }
 
 ````
+
+
+### Update your manifest.xml file
+
+````
+<extensions>
+    <extensionID>com.github.airext.DatePicker</extensionID>
+</extensions>
+````
